@@ -1,46 +1,13 @@
 # Shahilan Thavakumar
 
-**Computer Science Undergraduate | NSBM Green University**  
-**Career Goal: AI/ML Engineer | Interest: Cybersecurity**
+I'm a Computer Science undergraduate at NSBM Green University. My goal is to work as an AI/ML engineer in cybersecurity. One question I'd like to explore is how a model can flag unusual activity without overwhelming security analysts with false alarms.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shahilan-thavakumar-a265343a0)
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Shahilan)
+## Selected coursework
 
-## About
+- **Exam marks tracker (Python).** I wrote a command-line tool that checks each mark is between 0 and 100 and keeps a running count, average, minimum, and maximum as marks are entered. [View the tracker](https://github.com/Shahilan/Python_Practice/blob/main/Exam%20Marks%20Tracker.py)
+- **Pharmacy checkout (Python).** This exercise takes a product code and quantity, looks up the price, and prints an itemized bill. It handles unrecognized codes and accepts codes entered in upper or lower case. [View the checkout script](https://github.com/Shahilan/Python/blob/main/Pharmacy%20Management%20System.py)
+- **Student records (Java).** I used a small student class to practice encapsulation. A separate program sets a student's name and age through public methods and displays the record. [View the class and example](https://github.com/Shahilan/Java/tree/main/day7/q1)
 
-I'm a Computer Science undergraduate at NSBM Green University, aspiring to become an AI/ML engineer with a strong interest in cybersecurity.
+## Connect
 
-My technical skills include Python, Java, and web development. I'm currently developing my knowledge of machine learning, artificial intelligence, and secure software development through coursework and practical projects.
-
-## Education
-
-**NSBM Green University**  
-Computer Science Undergraduate
-
-## Technical Skills
-
-| Area | Technologies |
-| --- | --- |
-| Programming | Python, Java, JavaScript, PHP |
-| Web Development | HTML, CSS, Bootstrap |
-| Databases | MySQL |
-| Development Tools | Git, GitHub, Visual Studio Code |
-
-## Areas of Interest
-
-- Artificial intelligence and machine learning
-- Cybersecurity and secure software development
-- Software engineering and problem solving
-
-## Projects
-
-Explore my [public repositories](https://github.com/Shahilan?tab=repositories) for coursework and programming projects.
-
-<!-- Once you have selected your strongest projects, add 2–3 entries here with:
-     project name, a one-sentence description, technologies, and repository link.
-     Only feature projects you have actually completed or are actively building. -->
-
-## Contact
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shahilan-thavakumar-a265343a0)
-[![GitHub](https://img.shields.io/badge/GitHub-Repositories-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Shahilan?tab=repositories)
+I'd welcome a conversation about early-career opportunities in machine learning and cybersecurity. [Find me on LinkedIn](https://www.linkedin.com/in/shahilan-thavakumar-a265343a0)
