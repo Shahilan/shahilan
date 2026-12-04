@@ -1,6 +1,6 @@
 # Shahilan Thavakumar
 
-I'm a Computer Science undergraduate at NSBM Green University pursuing a career as an AI/ML engineer. I'm especially interested in using my cybersecurity knowledge to protect training data and test how models respond to unexpected or manipulated inputs.
+I'm a Computer Science undergraduate at NSBM Green University pursuing a career as an AI/ML engineer. I'm especially interested in using my cybersecurity knowledge to protect training data and test how models respond to unexpected or manipulated inputs. I also want to build AI tools that help developers find and fix security flaws before they release their software.
 
 ## Featured project
 
