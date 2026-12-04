@@ -1,6 +1,6 @@
 # Shahilan Thavakumar
 
-I'm a Computer Science undergraduate at NSBM Green University. My goal is to work as an AI/ML engineer in cybersecurity. One question I'd like to explore is how a model can flag unusual activity without overwhelming security analysts with false alarms.
+I'm a Computer Science undergraduate at NSBM Green University pursuing a career as an AI/ML engineer. I'm especially interested in using my cybersecurity knowledge to protect training data and test how models respond to unexpected or manipulated inputs.
 
 ## Featured project
 
